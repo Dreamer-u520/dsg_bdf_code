@@ -1,0 +1,100 @@
+# Centralised experimental configuration for DSG-BDF
+# All parameters referenced by the pipeline are defined here.
+
+paths:
+  # Directories provided by the manuscript (editable figures and figure data)
+  manuscript_figure_dir: ../可编辑图
+  manuscript_figure_data_dir: ../图代码
+  # Runtime outputs (created automatically)
+  output_dir: outputs
+  table_dir: outputs/experiment_results/tables
+  figure_dir: outputs/experiment_results/figures
+  process_dir: outputs/intermediate_process
+  checkpoint_dir: outputs/checkpoints
+
+experiment:
+  seed: 42
+  device: auto            # auto | cpu | cuda
+  quick: false            # quick minimal run (set via --quick)
+
+data:
+  image_size: 64
+  latent_channels: 4
+  structure_channels: 3   # outline edge, symmetry axis, layout density
+  text_vocab_size: 128
+  text_max_len: 16
+  train_samples: 320
+  val_samples: 80
+  test_samples: 120
+  # split ratios used when building train/val/test sets
+  split: [0.80, 0.10, 0.10]
+  # out-of-distribution datasets for generalisation experiments
+  ood_samples: 60
+  ood_shift: 0.15         # distributional shift magnitude for OOD sets
+  # robustness experiment
+  robustness_noise_levels: [0.0, 0.05, 0.10, 0.20]
+  robustness_occlusion: [0.0, 0.1, 0.2, 0.3]
+
+semantic_graph:
+  clip_text_dim: 64       # CLIP-style text embedding dimension (paper: 768)
+  clip_image_dim: 64      # CLIP-style image embedding dimension (paper: 768)
+  num_heads: 4
+  attention_dim: 64       # d_k of Eq.(1)
+  token_threshold: 0.25   # tau of Eq.(1) analysis
+  token_threshold_grid: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35]
+  gcn_layers: 2           # L in Eq.(2)
+  gcn_dim: 64             # d_g
+  graph_node_dim: 64
+  readout: mean           # mean pooling of Eq.(3)
+
+fusion:
+  latent_dim: 64          # d_u unified latent dimension (paper: 1024)
+  graph_proj_dim: 64      # d_g -> d_u projection
+  text_proj_dim: 64       # d_k -> d_u projection
+
+diffusion:
+  timesteps: 1000         # paper setting
+  train_timesteps: 200    # lightweight training sampling budget
+  beta_start: 1.0e-4
+  beta_end: 0.02
+  unet_channels: 32       # channel cardinality (paper: 320)
+  unet_depth: 3           # multi-scale depth
+  kernel_size: 3
+  controlnet_channels: 32
+  gamma_init: 1.0         # structural control strength coefficient gamma Eq.(9)
+
+training:
+  epochs: 3
+  batch_size: 8
+  learning_rate: 1.0e-3
+  weight_decay: 0.01
+  betas: [0.9, 0.999]
+  cosine_annealing: true
+  mixed_precision: auto   # auto | true | false
+  grad_clip: 1.0
+  eval_every: 1
+  # joint loss weights (alpha, beta, delta) Eq.(13)
+  loss_alpha: 1.0
+  loss_beta: 0.8
+  loss_delta: 0.6
+  loss_alpha_grid: [0.6, 0.8, 1.0, 1.2]
+  loss_beta_grid: [0.4, 0.6, 0.8, 1.0]
+  loss_delta_grid: [0.2, 0.4, 0.6, 0.8]
+  vgg_layers: [2, 3, 4]   # Gram matrix layers for style loss
+
+comparison:
+  models: [stable_diffusion, controlnet, gligen, t2i_adapter, composer, fashiondiff, patternnet, dsg_bdf]
+  seeds: [42, 7, 2024, 123, 888]     # five random seeds (paper protocol)
+  infer_steps: 25                    # DDIM inference steps (paper: 50; 25 for CPU)
+  p_value_threshold: 0.01
+
+evaluation:
+  clip_encoder: builtin   # builtin | openai
+  dino_encoder: vgg       # vgg | dino (falls back to vgg if unavailable)
+  fid_encoder: vgg        # inception | vgg (falls back to vgg if unavailable)
+  sss_repeats: 10         # number of repeated generations for style stability
+  eval_subset: 32         # test samples used per evaluation
+  num_seeds: 3            # number of sampling seeds for mean/std reporting
+  user_study_evaluators: 30
+  user_study_samples_per_model: 20
+  sensitivity_epochs: 1   # epochs for parameter-sensitivity runs

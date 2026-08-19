@@ -1,0 +1,104 @@
+[20:44:43] INFO quick mode applied (1 epoch, reduced samples/steps)
+[20:44:43] INFO device: cpu
+[20:44:43] INFO dataset sizes: {'train': 96, 'val': 32, 'test': 48, 'ood_fashion': 24, 'ood_modanet': 24}
+[20:44:43] INFO Table 1 saved
+[20:44:43] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\stable_diffusion.pth (val CLIP -0.1337)
+[20:44:58] INFO epoch 1 done: avg loss 0.8551 (noise 0.8228)
+[20:45:01] INFO validation CLIP-Score: -0.1393
+[20:45:01] INFO best checkpoint updated (CLIP-Score -0.1393)
+[20:45:01] INFO training finished in 6.9 s
+[20:45:15] INFO epoch 1 done: avg loss 0.9087 (noise 0.8768)
+[20:45:17] INFO validation CLIP-Score: -0.1434
+[20:45:17] INFO best checkpoint updated (CLIP-Score -0.1434)
+[20:45:17] INFO training finished in 6.2 s
+[20:45:30] INFO epoch 1 done: avg loss 0.9090 (noise 0.8771)
+[20:45:32] INFO validation CLIP-Score: -0.1438
+[20:45:32] INFO best checkpoint updated (CLIP-Score -0.1438)
+[20:45:32] INFO training finished in 6.1 s
+[20:45:45] INFO epoch 1 done: avg loss 0.9090 (noise 0.8771)
+[20:45:47] INFO validation CLIP-Score: -0.1438
+[20:45:47] INFO best checkpoint updated (CLIP-Score -0.1438)
+[20:45:47] INFO training finished in 6.0 s
+[20:46:00] INFO epoch 1 done: avg loss 0.9091 (noise 0.8772)
+[20:46:03] INFO validation CLIP-Score: -0.1439
+[20:46:03] INFO best checkpoint updated (CLIP-Score -0.1439)
+[20:46:03] INFO training finished in 6.2 s
+[20:46:16] INFO epoch 1 done: avg loss 0.9092 (noise 0.8773)
+[20:46:19] INFO validation CLIP-Score: -0.1439
+[20:46:19] INFO best checkpoint updated (CLIP-Score -0.1439)
+[20:46:19] INFO training finished in 6.7 s
+[20:46:33] INFO epoch 1 done: avg loss 0.9102 (noise 0.8783)
+[20:46:36] INFO validation CLIP-Score: -0.1443
+[20:46:36] INFO best checkpoint updated (CLIP-Score -0.1443)
+[20:46:36] INFO training finished in 6.9 s
+[20:46:46] INFO Table 2 saved
+[20:46:51] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures\Figure5_Semantic_Alignment_Matrix.png
+[20:46:51] INFO main comparison done (127.6 s)
+[20:46:51] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\stable_diffusion.pth (val CLIP -0.1337)
+[20:46:59] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\controlnet.pth (val CLIP -0.1393)
+[20:47:09] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\patternnet.pth (val CLIP -0.1439)
+[20:47:23] INFO epoch 1 done: avg loss 0.8432 (noise 0.8111)
+[20:47:25] INFO validation CLIP-Score: -0.1352
+[20:47:25] INFO best checkpoint updated (CLIP-Score -0.1352)
+[20:47:25] INFO training finished in 6.8 s
+[20:47:38] INFO epoch 1 done: avg loss 0.8813 (noise 0.8463)
+[20:47:41] INFO validation CLIP-Score: -0.1297
+[20:47:41] INFO best checkpoint updated (CLIP-Score -0.1297)
+[20:47:41] INFO training finished in 6.2 s
+[20:47:54] INFO epoch 1 done: avg loss 0.8811 (noise 0.8461)
+[20:47:57] INFO validation CLIP-Score: -0.1299
+[20:47:57] INFO best checkpoint updated (CLIP-Score -0.1299)
+[20:47:57] INFO training finished in 7.1 s
+[20:48:06] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:48:15] INFO Table 3 saved
+[20:48:16] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\stable_diffusion.pth (val CLIP -0.1337)
+[20:48:34] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\controlnet.pth (val CLIP -0.1393)
+[20:48:56] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\gligen.pth (val CLIP -0.1434)
+[20:49:19] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\t2i_adapter.pth (val CLIP -0.1438)
+[20:49:37] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\composer.pth (val CLIP -0.1438)
+[20:49:57] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\fashiondiff.pth (val CLIP -0.1439)
+[20:50:17] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\patternnet.pth (val CLIP -0.1439)
+[20:50:39] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:51:00] INFO Table 4 saved
+[20:51:00] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\controlnet_bidir.pth (val CLIP -0.1352)
+[20:51:21] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_controlnet.pth (val CLIP -0.1299)
+[20:51:42] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:52:03] INFO Table 5 saved
+[20:52:03] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\stable_diffusion.pth (val CLIP -0.1337)
+[20:52:03] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\controlnet.pth (val CLIP -0.1393)
+[20:52:03] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\gligen.pth (val CLIP -0.1434)
+[20:52:04] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\t2i_adapter.pth (val CLIP -0.1438)
+[20:52:04] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\composer.pth (val CLIP -0.1438)
+[20:52:04] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\fashiondiff.pth (val CLIP -0.1439)
+[20:52:04] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\patternnet.pth (val CLIP -0.1439)
+[20:52:05] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:52:05] INFO Table 6 saved
+[20:52:05] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\stable_diffusion.pth (val CLIP -0.1337)
+[20:52:15] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\controlnet.pth (val CLIP -0.1393)
+[20:52:25] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\gligen.pth (val CLIP -0.1434)
+[20:52:35] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\fashiondiff.pth (val CLIP -0.1439)
+[20:52:45] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\patternnet.pth (val CLIP -0.1439)
+[20:52:55] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:53:06] INFO Table 7 saved
+[20:53:06] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:53:15] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:53:23] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:53:32] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:53:41] INFO Table S1 (parameter sensitivity) saved
+[20:53:41] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:54:51] INFO Table S2 (robustness) saved
+[20:54:51] INFO checkpoint loaded: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/checkpoints\dsg_bdf.pth (val CLIP -0.1443)
+[20:54:56] INFO epoch 1 done: avg loss 0.8471 (noise 0.8128)
+[20:54:59] INFO validation CLIP-Score: -0.1404
+[20:54:59] INFO best checkpoint updated (CLIP-Score -0.1404)
+[20:54:59] INFO training finished in 7.9 s
+[20:55:01] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures\Figure4_Training_Convergence.png
+[20:55:05] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures\Figure6_SCI_Comparison.png
+[20:55:06] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures\Figure8_Semantic_Modulation.png
+[20:55:08] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/intermediate_process\Figure2_Feature_Evolution.png
+[20:55:09] INFO figure saved: D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures\Figure7_CoDistribution.png
+[20:55:09] INFO all visualisations generated
+[20:55:09] INFO ALL EXPERIMENTS COMPLETED in 626.2 s
+[20:55:09] INFO tables -> D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/tables
+[20:55:09] INFO figures -> D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/experiment_results/figures
+[20:55:09] INFO process -> D:\Yu.H.G\修改\8月\8.21返回-应用ControlNet条件扩散模型与CLIP ViT-L14跨模态语义对齐算法优化服装设计主题图案生成中的语义可控性与风格稳定\dsg_bdf_code\outputs/intermediate_process

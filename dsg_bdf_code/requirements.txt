@@ -1,0 +1,16 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.6
+Pillow>=9.0
+scipy>=1.9
+scikit-learn>=1.1
+PyYAML>=6.0
+openpyxl>=3.0
+psutil>=5.9
+
+# Optional (used only when available; the pipeline falls back to built-in
+# encoders if these are not installed)
+opencv-python>=4.6
+torchvision>=0.15
